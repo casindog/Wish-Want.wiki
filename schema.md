@@ -64,6 +64,7 @@
 
 |column name|data type|details|
 |---|---|---|
+|`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
 |`product_id`|integer|not null, indexed, foreign key|
 
@@ -77,6 +78,7 @@
 
 |column name|data type|details|
 |---|---|---|
+|`id`|integer|not null, primary key|
 |`user_id`|integer|not null, foreign key|
 |`product_id`|integer|not null, foreign key|
 
