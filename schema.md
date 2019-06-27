@@ -23,7 +23,7 @@
 |`id`|integer|not null, primary key|
 |`original_price`|string|not null|
 |`discount_price`|string|not null|
-|`purchased_count`|integer|not null|
+|`transactions`|integer|not null|
 |`verified`|boolean|not null|
 |`fast_shipping`|boolean|not null|
 |`almost_gone`|boolean|not null|
