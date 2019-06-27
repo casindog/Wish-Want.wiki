@@ -9,14 +9,12 @@
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
 |`order_history`|array|not null|
-|`review_id`|integer|not null, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `review_id` references reviews
-* index on `review_id`
+
 
 ### `products`
 
