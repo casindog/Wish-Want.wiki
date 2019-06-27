@@ -74,7 +74,7 @@
 * index on `product_id`
 
 
-### `wish_list`
+### `wish_lists`
 
 |column name|data type|details|
 |---|---|---|
