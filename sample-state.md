@@ -109,6 +109,15 @@
                 product_id: 2
             }
         }
-    }
+    },
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ["Incorrect email/password combination"],
+        transaction: ["Check Credit Card # and Security Code"],
+    },
+    session: {currentUserId: 3}
+
 }
  ```
