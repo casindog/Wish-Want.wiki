@@ -1,7 +1,7 @@
 
 # Desire Design Documents
 
-* [Schema](www.google.com)
+* [Schema](https://github.com/casindog/FullStack-Project/wiki/schema)
 * [Sample State](www.yahoo.com)
 
 
