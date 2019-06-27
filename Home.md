@@ -2,7 +2,7 @@
 # Desire Design Documents
 
 * [Schema](https://github.com/casindog/FullStack-Project/wiki/schema)
-* [Sample State](www.yahoo.com)
+* [Sample State](https://github.com/casindog/FullStack-Project/wiki/sample-state)
 
 
 
