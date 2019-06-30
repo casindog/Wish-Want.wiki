@@ -3,14 +3,14 @@
 API Endpoints
 
 ## users
-* GET /api/users - returns the user information of displayed chirps and for the User Search feature
+* GET /api/users - returns the user wishlist
 * POST /api/users - sign up
 
 ## session
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## chirps
+## pr
 * GET /api/chirps - returns relevant chirps (filtered by data/params)
 * GET /api/chirps/:id - returns chirp
 * POST /api/chirps - creates a chirp
