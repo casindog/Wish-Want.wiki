@@ -21,6 +21,7 @@
 |column name|data type|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
+|`name`|string|not null|
 |`original_price`|string|not null|
 |`discount_price`|string|not null|
 |`transactions`|integer|not null|
@@ -29,6 +30,8 @@
 |`almost_gone`|boolean|not null|
 |`just_shipping`|boolean|not null|
 |`type`|string|not null|
+|`size`|string||
+|`color`|string||
 |`seller_id`|integer|not null, indexed, foreign key|
 
 * seller_id references sellers
