@@ -1,6 +1,7 @@
 Our components are organized as follows:
 
-* Login/Sign-up
+* /login 
+* /sign-up
 * /products/popular
 * /products/express
 * /products/recently-viewed
