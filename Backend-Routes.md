@@ -14,6 +14,6 @@
 ## `reviews`
 * `POST /api/products` - user leaves a product review & rating
 
-## `shopping_cart` - Maybe this should actually be a frontend route. When a user makes a purchase, then the database inventory would be reflected. 
+## `shopping_cart` - Maybe this should actually be a frontend route. When a user makes a purchase, then the database inventory would be adjusted. 
 * `POST /api/cart/:product_id` - user adds an item into the cart
 * `DELETE /api/cart/:product_id` - user removes an item from the cart
