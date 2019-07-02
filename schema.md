@@ -41,7 +41,7 @@
 * product_id references products
 * index on `product_id`
 
-### `transactions
+### `transactions`
 |column name|data type|details|
 |---|---|---|
 |`product_id`|integer|not null, indexed, foreign key|
