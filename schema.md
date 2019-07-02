@@ -21,7 +21,6 @@
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
 |`original_price`|string|not null|
-|`discount_price`|string|not null|
 |`transactions`|integer|not null|
 |`verified`|boolean|not null|
 |`fast_shipping`|boolean|not null|
