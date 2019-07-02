@@ -12,14 +12,14 @@ Desire, a Wish clone, is an e-commerce website. It allows users to purchase, lea
 * Logged in users can add/remove items into their cart
 * Users can make a purchase.
 
-### 4. Reviews (07/10/2019, 2 days)
+### 4. Discovery(Filtered Views) and Infinite scroll through products (07/08/2019, 2 day)
+* Categories 
+
+### 5. Reviews (07/10/2019, 1 days)
 * Logged in users can leave a review & rating on a product.
 * The cumulative rating score is shown for each product.
 
-### 5. Discovery(Filtered Views) and Infinite scroll through products (07/11/2019, 1 day)
-* Categories 
-
-### 6. Search Products (07/12/2019, 1 day)
+### 6. Search Products (07/11/2019, 1 day)
 * Users can search for a product using a search bar. 
 
 ### 7. Production README (07/12/2019, 0.5 days)
