@@ -4,16 +4,21 @@
 ## API Endpoints
 
 ## `users`
-* `GET /api/users` - returns the user wishlist
+* `GET /api/users/:id` - returns the user wishlist
 * `POST /api/users` - sign up
 
 ## `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 
-## `reviews`
-* `POST /api/products` - user leaves a product review & rating
+## `product`
+* `GET /api/products` - index page for products view
+* `GET /api/products/:id` - show page for a product
 
-## `shopping_cart` - Maybe this should actually be a frontend route. When a user makes a purchase, then the database inventory would be adjusted. 
-* `POST /api/cart/:product_id` - user adds an item into the cart
-* `DELETE /api/cart/:product_id` - user removes an item from the cart
+## `reviews`
+* `POST /api/products` - user leaves a product review and/or rating
+* `DELETE /api/products` - user removes a review
+
+## `cart` 
+* `POST /api/cart/` - user adds an item into the cart
+* `DELETE /api/cart/` - user removes an item from the cart
