@@ -7,8 +7,7 @@
                 email: "fakeuser1@hotmail.com",
                 password_digest: "awoief",
                 session_token: "asd;flaw;oe",
-                order_history: ["Watch", "Underwear", "Shoes"]
-                created_at: "1/1/2000"
+                created_at: "1/1/2000",
                 updated_at: "1/1/2001"
             },
             2: {
@@ -16,8 +15,7 @@
                 email: "fakeuser2@yahoo.com",
                 password_digest: "joaweif;awef",
                 session_token: "aiwefo;owe;f",
-                order_history: ["Videogame", "Socks"]
-                created_at: "1/1/2010"
+                created_at: "1/1/2010",
                 updated_at: "1/1/2011"
             },
             3: {
@@ -25,35 +23,74 @@
                 email: "fakeuser3@email.com",
                 password_digest: "oiawejf;",
                 session_token: "9832u8r9s",
-                order_history: ["Basketball", "Pen"]
-                created_at: "1/1/2015"
+                created_at: "1/1/2015",
                 updated_at: "1/1/2016"
             }
         },
         products: {
             1: {
                 id: 1,
+                name: 'diamond ring',
                 original_price: "$100",
-                discount_price: "$10",
                 transactions: 9001,
                 verified: true,
                 fast_shipping: false,
                 almost_gone: true,
                 just_shipping: false, 
-                type: "Hobbies",
                 seller_id: 1
             },
             2: {
                 id: 2,
+                name: 'supreme underwear'
                 original_price: "$30",
-                discount_price: "$3",
                 transactions: 501,
                 verified: true,
                 fast_shipping: true,
                 almost_gone: false,
                 just_shipping: false, 
-                type: "Accessories",
                 seller_id: 2
+            }
+        },
+        discounts: {
+            1: {
+                id: 1, 
+                duration: #12/31/2020#,
+                product_id: 1,
+                discount_price: "$10"
+            },
+            2: {
+                id: 2,
+                duration: #7/1/2021#,
+                product_id: 2,
+                discount_price: "$3"
+            }
+        },
+        categories: {
+            1: {
+                id: 1,
+                category: "Electronics"
+            },
+            2: {
+                id: 2,
+                category: "Accessories"
+            },
+            3: {
+                id: 3,
+                category: "Fashion"
+            },
+            4: {
+                id: 4,
+                category: "Jewelry"
+            }
+        },
+        product_categories: {
+            1: {
+                product_id: 1, 
+                category_id: 4
+            }
+            2: {
+                product_id: 2,
+                category_id: 3
             }
         },
         sellers: {
