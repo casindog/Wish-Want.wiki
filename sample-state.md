@@ -97,32 +97,31 @@
             1: {
                 id: 1,
                 name: "ReallyCoolStoreName",
-                rating: 81.23,
-                review_id: 1
             },
             2: {
                 id: 2,
                 name: "AnotherCoolStoreName",
-                rating: 92.43,
-                review_id: 2
             },
         },
         reviews: {
             1: {
                 id: 1,
-                comment: "Great Product!"
+                comment: "Great Product!",
+                rating: 5,
                 user_id: 1,
                 product_id: 1
             }
             2: {
                 id: 2,
-                comment: "buyers remorse!!"
+                comment: "buyers remorse!!",
+                rating: 1,
                 user_id: 2,
                 product_id: 2
             }
             3: {
                 id: 3,
-                comment: "I love it"
+                comment: "I love it",
+                rating: 5,
                 user_id: 3,
                 product_id: 2
             }
