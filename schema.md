@@ -55,7 +55,7 @@
 ### `categories`
 |column name|data type|details|
 |---|---|---|
-|`category_id`|integer|not null, primary key|
+|`id`|integer|not null, primary key|
 |`category`|string|not null|
 
 ### `product_categories`
