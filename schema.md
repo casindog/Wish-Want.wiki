@@ -28,8 +28,6 @@
 |`almost_gone`|boolean|not null|
 |`just_shipping`|boolean|not null|
 |`type`|string|not null|
-|`size`|string|bonus|
-|`color`|string|bonus|
 |`seller_id`|integer|not null, indexed, foreign key|
 
 * seller_id references sellers
