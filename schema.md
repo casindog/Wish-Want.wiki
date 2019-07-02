@@ -44,7 +44,7 @@
 |`id`|integer|not null, primary key|
 |`name`|string|not null, unique|
 |`rating`|float|not null|
-|`review_id`|string|not null, indexed, foreign key|
+|`review_id`|integer|not null, indexed, foreign key|
 
 * `review_id` references reviews
 * index on `review_id`
